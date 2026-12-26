@@ -169,7 +169,7 @@ a.mini-price:hover{background:var(--terracotta);}
 .p-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;overflow:hidden;transition:.2s;cursor:pointer;}
 .p-card:hover{background:rgba(255,255,255,.11);transform:translateY(-3px);}
 .p-card:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
-.p-photo{width:100%;height:170px;object-fit:cover;}
+.p-photo{width:100%;height:220px;object-fit:cover;}
 .p-body{padding:20px 24px 24px;}
 .p-card h4{color:#fff;font-size:18px;margin-bottom:6px;}
 .p-card p{color:#cfd9d2;font-size:13.5px;margin-bottom:12px;}
@@ -211,6 +211,8 @@ table.grade-table td b{color:var(--forest);}
 .tier-line .t-item{font-size:13.5px;color:#4a4a4a;}
 .tier-line .t-item b{display:block;color:var(--forest);font-size:11.5px;text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px;font-family:'Poppins',sans-serif;font-weight:700;}
 .retail-note{margin-top:16px;background:#fff;border:1px dashed var(--gold);border-radius:12px;padding:14px 18px;font-size:13px;color:#4a4a4a;}
+.modal-photo{display:block;width:180px;max-width:40%;height:auto;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.18);float:right;margin:0 0 14px 18px;}
+@media(max-width:600px){.modal-photo{float:none;width:160px;max-width:60%;margin:0 auto 14px;}}
 .retail-note b{color:var(--forest);}
 
 /* LOGISTICS FACTS (reused inside Contact shipping strip) */
@@ -509,7 +511,7 @@ footer li{margin-bottom:10px;}
 
 <div class="product-grid">
 <div class="p-card" data-modal="coffee" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View Coffee types, grades and prices">
-<img class="p-photo" src="assets/coffee-cups-trio.jpg" alt="Three cups showing brewed coffee, ground coffee and whole coffee beans">
+<img class="p-photo" src="assets/retail-pack-coffee.jpg" alt="D A TRADERS Wayanad Coffee retail pouch, 250g, beside whole roasted coffee beans — AI-generated representative packaging concept">
 <div class="p-body">
 <h4>Coffee — Robusta &amp; Arabica</h4>
 <p>Shade-grown Wayanad coffee, cherry, parchment and plantation processed, sun-dried and milled at origin.</p>
@@ -518,7 +520,7 @@ footer li{margin-bottom:10px;}
 </div>
 </div>
 <div class="p-card" data-modal="pepper" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View Black and White Pepper types, grades and prices">
-<img class="p-photo" src="assets/pepper-mortar.jpg" alt="Black peppercorns in a bowl with a mortar and pestle">
+<img class="p-photo" src="assets/retail-pack-black-pepper.jpg" alt="D A TRADERS Black Pepper retail pouch, 250g, beside whole black peppercorns — AI-generated representative packaging concept">
 <div class="p-body">
 <h4>Black &amp; White Pepper</h4>
 <p>Bold, pungent Malabar black pepper, and cleaner double-retted white pepper — Wayanad's signature crop.</p>
@@ -527,7 +529,7 @@ footer li{margin-bottom:10px;}
 </div>
 </div>
 <div class="p-card" data-modal="cardamom" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View Cardamom types, grades and prices">
-<img class="p-photo" src="assets/cardamom-bowl.jpg" alt="Bowl of green cardamom pods">
+<img class="p-photo" src="assets/retail-pack-cardamom.jpg" alt="D A TRADERS Green Cardamom retail pouch, 250g, beside whole cardamom pods — AI-generated representative packaging concept">
 <div class="p-body">
 <h4>Cardamom</h4>
 <p>Aromatic small cardamom, sized and colour-sorted to Idukki auction grade.</p>
@@ -747,6 +749,7 @@ footer li{margin-bottom:10px;}
 <div class="tab-panel" id="tab-pepper-white">
 <div class="grading-block">
 <h3>White Pepper — Production &amp; Grades</h3>
+<img class="modal-photo" src="assets/retail-pack-white-pepper.jpg" alt="D A TRADERS White Pepper retail pouch, 250g, beside whole white peppercorns — AI-generated representative packaging concept">
 <p style="color:#4a4a4a;font-size:14.5px;margin-bottom:18px;">Produced by double-retting fully ripe red pepper berries in water to loosen and remove the outer skin (pericarp), leaving the clean white inner seed — a slower, more selective process than black pepper production.</p>
 <div class="table-scroll">
 <table class="grade-table">
